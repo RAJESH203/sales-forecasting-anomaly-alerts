@@ -1,0 +1,177 @@
+{
+  "history_months": 23,
+  "history": [
+    "2025-01-01",
+    "2026-11-01"
+  ],
+  "backtest_months": [
+    "2026-06-01",
+    "2026-11-01"
+  ],
+  "revenue_model": {
+    "intercept_per_day": 5705.42,
+    "slope_per_day_per_month": -12.19,
+    "sigma_per_day": 262.98,
+    "r2": 0.094
+  },
+  "orders_model": {
+    "intercept_per_day": 26.162,
+    "slope_per_day_per_month": -0.0438,
+    "sigma_per_day": 0.91,
+    "r2": 0.1
+  },
+  "backtest_metrics": [
+    {
+      "target": "revenue",
+      "method": "Trend per day (model)",
+      "mape_pct": 3.349,
+      "rmse": 7152.081,
+      "mae": 5451.856,
+      "bias_pct": -1.602
+    },
+    {
+      "target": "revenue",
+      "method": "Seasonal naive",
+      "mape_pct": 6.222,
+      "rmse": 11981.862,
+      "mae": 10293.275,
+      "bias_pct": -4.476
+    },
+    {
+      "target": "revenue",
+      "method": "Mean per day",
+      "mape_pct": 4.482,
+      "rmse": 8537.221,
+      "mae": 7283.58,
+      "bias_pct": -3.229
+    },
+    {
+      "target": "orders",
+      "method": "Trend per day (model)",
+      "mape_pct": 3.734,
+      "rmse": 35.456,
+      "mae": 27.854,
+      "bias_pct": -1.085
+    },
+    {
+      "target": "orders",
+      "method": "Seasonal naive",
+      "mape_pct": 4.436,
+      "rmse": 34.706,
+      "mae": 33.833,
+      "bias_pct": -3.605
+    },
+    {
+      "target": "orders",
+      "method": "Mean per day",
+      "mape_pct": 4.275,
+      "rmse": 39.334,
+      "mae": 31.765,
+      "bias_pct": -2.565
+    }
+  ],
+  "forecast": [
+    {
+      "month": "2026-12",
+      "revenue_forecast": 168177.0,
+      "revenue_lo80": 156430.35,
+      "revenue_hi80": 179923.66,
+      "revenue_lo95": 149715.14,
+      "revenue_hi95": 186638.86,
+      "orders_forecast": 779.81,
+      "orders_lo80": 739.16,
+      "orders_hi80": 820.46,
+      "orders_lo95": 715.92,
+      "orders_hi95": 843.7
+    },
+    {
+      "month": "2027-01",
+      "revenue_forecast": 167799.13,
+      "revenue_lo80": 155930.74,
+      "revenue_hi80": 179667.51,
+      "revenue_lo95": 149145.95,
+      "revenue_hi95": 186452.31,
+      "orders_forecast": 778.45,
+      "orders_lo80": 737.38,
+      "orders_hi80": 819.53,
+      "orders_lo95": 713.9,
+      "orders_hi95": 843.01
+    },
+    {
+      "month": "2027-02",
+      "revenue_forecast": 151219.2,
+      "revenue_lo80": 140381.87,
+      "revenue_hi80": 162056.52,
+      "revenue_lo95": 134186.5,
+      "revenue_hi95": 168251.89,
+      "orders_forecast": 701.89,
+      "orders_lo80": 664.39,
+      "orders_hi80": 739.4,
+      "orders_lo95": 642.95,
+      "orders_hi95": 760.84
+    },
+    {
+      "month": "2027-03",
+      "revenue_forecast": 167043.38,
+      "revenue_lo80": 154906.75,
+      "revenue_hi80": 179180.01,
+      "revenue_lo95": 147968.6,
+      "revenue_hi95": 186118.15,
+      "orders_forecast": 775.74,
+      "orders_lo80": 733.74,
+      "orders_hi80": 817.74,
+      "orders_lo95": 709.73,
+      "orders_hi95": 841.75
+    },
+    {
+      "month": "2027-04",
+      "revenue_forecast": 161289.2,
+      "revenue_lo80": 149402.8,
+      "revenue_hi80": 173175.59,
+      "revenue_lo95": 142607.72,
+      "revenue_hi95": 179970.68,
+      "orders_forecast": 749.4,
+      "orders_lo80": 708.27,
+      "orders_hi80": 790.54,
+      "orders_lo95": 684.75,
+      "orders_hi95": 814.05
+    },
+    {
+      "month": "2027-05",
+      "revenue_forecast": 166287.63,
+      "revenue_lo80": 153851.51,
+      "revenue_hi80": 178723.75,
+      "revenue_lo95": 146742.17,
+      "revenue_hi95": 185833.09,
+      "orders_forecast": 773.03,
+      "orders_lo80": 729.99,
+      "orders_hi80": 816.06,
+      "orders_lo95": 705.38,
+      "orders_hi95": 840.67
+    }
+  ],
+  "forecast_revenue_total_6m": 981815.53,
+  "forecast_orders_total_6m": 4558.3,
+  "anomaly_alerts": [
+    {
+      "target": "revenue",
+      "month": "2025-11",
+      "actual": 185148.98,
+      "fitted": 167505.84,
+      "lo95": 150737.82,
+      "hi95": 184273.87,
+      "deviation_pct": 10.53,
+      "alert": "ABOVE 95% interval"
+    },
+    {
+      "target": "orders",
+      "month": "2026-09",
+      "actual": 696.0,
+      "fitted": 758.59,
+      "lo95": 698.41,
+      "hi95": 818.78,
+      "deviation_pct": -8.25,
+      "alert": "BELOW 95% interval"
+    }
+  ]
+}

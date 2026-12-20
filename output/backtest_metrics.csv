@@ -1,0 +1,7 @@
+target,method,mape_pct,rmse,mae,bias_pct
+revenue,Trend per day (model),3.3493,7152.0814,5451.8561,-1.6016
+revenue,Seasonal naive,6.2218,11981.862,10293.275,-4.4762
+revenue,Mean per day,4.482,8537.2214,7283.5804,-3.2288
+orders,Trend per day (model),3.7335,35.4564,27.8539,-1.0846
+orders,Seasonal naive,4.4364,34.7059,33.8333,-3.6052
+orders,Mean per day,4.2752,39.3339,31.765,-2.5651
