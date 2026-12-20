@@ -1,6 +1,6 @@
 """
 Sales Forecasting & Anomaly Alerts
-Rajesh Reddy — portfolio project 2
+Rajesh Reddy - portfolio project 2
 
 Forecasts monthly revenue and orders 6 months ahead with prediction
 intervals, backtests the model on the last 6 months against benchmarks,
@@ -14,14 +14,14 @@ clean file before modelling.
 Method (deliberately simple and explainable):
   * Calendar normalisation: model revenue/orders PER DAY, then multiply
     by days in month. February's dip is mostly a short month, not weak
-    trading — modelling raw monthly totals would bake that artefact in.
+    trading - modelling raw monthly totals would bake that artefact in.
   * Linear trend (OLS) on the per-day rate. With only 23 months of
     history, seasonal models (Holt-Winters, Fourier terms) overfit:
     they were tested and backtested worse than the trend model, so they
     were rejected. See README.
   * Prediction intervals from residual variance with the standard OLS
     leverage adjustment, using Student-t critical values.
-  * Backtest: fit on Jan 2025–May 2026, predict Jun–Nov 2026, compare
+  * Backtest: fit on Jan 2025-May 2026, predict Jun-Nov 2026, compare
     MAPE/RMSE against seasonal-naive (same month last year) and a
     mean-per-day benchmark.
   * Anomaly alerts: actual outside the 95% prediction interval.
@@ -254,7 +254,7 @@ def chart_forecast(kpi: pd.DataFrame, fc: pd.DataFrame) -> None:
         label="95% prediction interval",
     )
     ax.set_title(
-        "Sales Forecast — Monthly Revenue, Next 6 Months\n"
+        "Sales Forecast - Monthly Revenue, Next 6 Months\n"
         "Synthetic data · calendar-normalised trend model · backtested",
         loc="left", fontsize=17, fontweight="bold", color=NAVY, pad=18,
     )
@@ -286,7 +286,7 @@ def chart_backtest(detail: pd.DataFrame, metric_rows: pd.DataFrame) -> None:
     ax.fill_between(rev["month"], rev["model_lo95"] / 1000, rev["model_hi95"] / 1000,
                     color=TEAL, alpha=0.15, label="Model 95% interval")
     ax.set_title(
-        "Backtest — Last 6 Months Held Out, Revenue\n"
+        "Backtest - Last 6 Months Held Out, Revenue\n"
         "Model trained only on data before Jun 2026 · no peeking",
         loc="left", fontsize=17, fontweight="bold", color=NAVY, pad=18,
     )
@@ -334,7 +334,7 @@ def chart_anomalies(scans: pd.DataFrame) -> None:
         style_ax(ax)
     axes[0].legend(frameon=False, loc="lower left", fontsize=9, ncol=4)
     fig.suptitle(
-        "Anomaly Alerts — Actuals Outside the 95% Prediction Interval\n"
+        "Anomaly Alerts - Actuals Outside the 95% Prediction Interval\n"
         "Synthetic data · alerts trigger investigation, not automatic conclusions",
         x=0.07, ha="left", fontsize=17, fontweight="bold", color=NAVY,
     )
